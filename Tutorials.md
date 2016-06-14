@@ -1,7 +1,8 @@
-# Installing cottage 
+## Installing cottage 
 Run `npm install --save cottage` in your project directory.
 
-# Creating a server
+## Creating a server
+Here are some basic Hello, world! example:
 ```js
 'use strict'; // unnecessary in Node v6
 
@@ -13,5 +14,4 @@ app.get('/', function*(req, res) {
 });
 
 app.listen(8080);
-
 ```
