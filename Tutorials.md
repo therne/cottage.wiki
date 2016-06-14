@@ -9,6 +9,7 @@ Here are some basic Hello, world! example:
 const cottage = require('cottage');
 
 const app = cottage();
+
 app.get('/', function*(req, res) {
     return "Hello, world!";
 });
